@@ -1,4 +1,3 @@
-# Home
 Welcome to the RElooker wiki!
 RElooker is still in early developpement. A lot of core features are still missing. General Working/ToDo is duplicated in the README. Details should be available here.
 
