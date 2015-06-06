@@ -3,4 +3,7 @@ RElooker currently creates a pixmap of size (16 X N/16) and pairs the hex viewer
 
 Algorithms availables for color selections are:
 - Byte class range
-- Local shannon entropy
+- Local shannon entropy  
+
+![Range](http://wakowakowako.com/mixbo/range.png)
+![Entropy](http://wakowakowako.com/mixbo/entropy.png)
