@@ -3,16 +3,16 @@ RElooker is still in early developpement. A lot of core features are still missi
 
 ### Task List
 
-- [x] 2D Visualization
+- [x] [2D Visualization](https://github.com/Mixbo/relooker/wiki/twodimension)
   - [x] Value range (Null,FF,Low,High,Ascii)
   - [x] Hex Viewer
     - [x] String Highlight
-  - [x] Entropy Viewer
+  - [x] Entropy Viewer (branch 'entropy')
 - [ ] Media listing
 - [ ] 3D Viewer ( ! )
   - [ ] Call Structure Viewer
 - [ ] Create Editors
-  - [ ] Hex Editor
+  - [ ] Hex Editor (branch 'hexEditor')
   - [ ] Strings Editor
   - [ ] Ressources Editor
   - [ ] Disassembly Editor
