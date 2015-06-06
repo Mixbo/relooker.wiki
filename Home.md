@@ -3,7 +3,7 @@ RElooker is still in early developpement. A lot of core features are still missi
 
 ### Task List
 
-- [x] [2D Visualization](https://github.com/Mixbo/relooker/wiki/twodimension)
+- [x] [2D Visualization](https://github.com/Mixbo/relooker/wiki/Two-Dimensional)
   - [x] Value range (Null,FF,Low,High,Ascii)
   - [x] Hex Viewer
     - [x] String Highlight
