@@ -7,7 +7,7 @@ RElooker is still in early developpement. A lot of core features are still missi
   - [x] Value range (Null,FF,Low,High,Ascii)
   - [x] Hex Viewer
     - [x] String Highlight
-  - [ ] Entropy Viewer
+  - [x] Entropy Viewer
 - [ ] Media listing
 - [ ] 3D Viewer ( ! )
   - [ ] Call Structure Viewer
@@ -16,7 +16,7 @@ RElooker is still in early developpement. A lot of core features are still missi
   - [ ] Strings Editor
   - [ ] Ressources Editor
   - [ ] Disassembly Editor
-- [ ] Add Graphic Stats ( Pie Charts! )
+- [x] Add Graphic Stats ( Pie Charts! )
 
 ### Adding a feature
 1. Each feature is developed in its own branch (or fork).
